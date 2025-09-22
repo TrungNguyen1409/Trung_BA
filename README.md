@@ -10,7 +10,7 @@
   <h1 align="center">Are Smart Contract Attack Strategies Optimized?</h1>
 
   <p align="center">
-    This work is in the frame of my Bachelor's thesis at the Technical University of Munich
+    This work is in the frame of my Bachelor's thesis at the Technical University of Munich & Imperial College London
     <br />
     <a href="https://github.com/TrungNguyen1409/Trung_BA/blob/main/Trung_Bachelor_Thesis.pdf"><strong>Research Paper »</strong></a>
   </p>
